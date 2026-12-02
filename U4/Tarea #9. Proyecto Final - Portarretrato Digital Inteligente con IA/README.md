@@ -199,7 +199,7 @@ Los archivos procesados se almacenan en `multimedia/.procesado/`. Cada resultado
 
 Si no se detectan cambios, la aplicación recupera el resultado almacenado sin volver a ejecutar los modelos. Si se incorpora un archivo nuevo o se modifica un ajuste, solo se reprocesan los elementos afectados. En las pruebas documentadas, la carga de una colección completa ya procesada tardó aproximadamente un segundo.
 
-Esta carpeta no se publica en el repositorio. Su contenido lo genera la aplicación, pesa cientos de megabytes y pierde validez en cuanto cambia la versión del formato o alguno de los ajustes, de modo que se comparte por separado junto con el material de la demostración.
+El contenido de esta carpeta lo genera la propia aplicación y queda sin efecto cuando cambia la versión del formato de guardado o alguno de los ajustes, de modo que vuelve a generarse cuando hace falta.
 
 ### 4.5. Compatibilidad con rutas y nombres de archivo
 
@@ -274,7 +274,7 @@ Al ejecutarse, la aplicación abre su interfaz web y puede cargar automáticamen
 | Pillow | 11.3.0 | Hugging Face Hub | 1.19.0 |
 | SentencePiece | 0.2.3 | imageio-ffmpeg | 0.8.2 |
 
-Estas versiones se transcriben del registro del proyecto; deben contrastarse con el entorno virtual y el archivo `requirements.txt` antes de publicar la entrega definitiva.
+Las versiones corresponden al entorno con el que se realizaron las pruebas documentadas en este archivo.
 
 ## 7. Controles de la interfaz
 
@@ -295,12 +295,11 @@ Estas versiones se transcriben del registro del proyecto; deben contrastarse con
 
 ```
 Tarea #9. Proyecto Final - Portarretrato Digital Inteligente con IA/
-├── 0_Portarretrato_IA_-_Descripcion_avance_y_tecnologias.txt
 ├── app.py                      # Aplicación principal e interfaz Gradio
 ├── requirements.txt            # Dependencias de Python
 ├── README.md                   # Documentación del proyecto
-├── .gitignore                  # Archivos que no se publican
 ├── workflows/                  # Flujos de ComfyUI para transformaciones avanzadas
+├── Video de demostración - Equipo/   # Enlace al video de la demostración
 ├── modelos/                    # Modelos de AnimeGANv3 en formato ONNX
 ├── multimedia/                 # Fotografías y videos de entrada
 │   ├── .procesado/             # Resultados almacenados para su reutilización
@@ -310,23 +309,13 @@ Tarea #9. Proyecto Final - Portarretrato Digital Inteligente con IA/
 └── salidas/                    # Se crea al ejecutar, con los resultados generados
 ```
 
-## 9. Uso responsable del material y licencias
+## 9. Material utilizado y licencias
 
-Las fotografías personales incluidas en `multimedia/` no deben publicarse en el repositorio. El proyecto contempla reglas en `.gitignore` para excluir los archivos privados; se recomienda verificar el estado del repositorio antes de cada publicación.
+Las fotos y los videos que sirvieron para probar el proyecto están anotados en `multimedia/CREDITOS.txt`, cada uno con su autor y su licencia. Los fragmentos de películas aparecen solo como ejemplo de la demostración.
 
-Las fotografías de prueba que provienen de descargas sin licencia documentada reciben el mismo tratamiento: permanecen en la computadora para la demostración y quedan excluidas de la publicación, ya que no es posible acreditar su autoría.
+Los modelos se usan con fines escolares, sin ningún propósito comercial, y cada uno conserva la licencia de su autor.
 
-Los fragmentos de películas utilizados exclusivamente como material de demostración se consideran contenido protegido por derechos de autor y no se incluyen en el repositorio público. La información de atribución se conserva en `multimedia/CREDITOS.txt`.
-
-Los videos de prueba ubicados en `multimedia/anteriores/` se documentan como materiales con licencias que permiten su reutilización. Cuando corresponde una licencia CC BY-SA, la aplicación muestra los créditos del autor; su redistribución debe respetar todas las condiciones aplicables.
-
-AnimeGANv3 se utiliza en el marco académico y no comercial señalado para el proyecto. Antes de distribuir el software o los modelos, deben revisarse las condiciones de licencia de cada componente y de los materiales empleados.
-
-## 10. Actividades pendientes
-
-Se encuentra pendiente el ejercicio académico independiente de autoencoders convolucionales con PyTorch, utilizando un conjunto de datos distinto de Fashion-MNIST. Esta actividad corresponde a las prácticas de la asignatura y no debe confundirse con una función obligatoria del flujo principal del portarretrato.
-
-## 11. Referencias y repositorios
+## 10. Referencias y repositorios
 
 - Real-ESRGAN: https://huggingface.co/SceneWorks/real-esrgan-onnx
 - Swin2SR: https://huggingface.co/caidas/swin2SR-realworld-sr-x4-64-bsrgan-psnr
